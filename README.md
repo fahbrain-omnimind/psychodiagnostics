@@ -9,7 +9,7 @@ tags:
   - embodied-ai
   - benchmark
   - agentic-ai
-summary: Public sanitized bank for the Psychodiagnostics-V embodied-agent battery (14 runs: T01-T10 task-v2 + C01-C04 cleanroom).
+summary: "Public sanitized bank for the Psychodiagnostics-V embodied-agent battery (14 runs: T01-T10 task-v2 + C01-C04 cleanroom)."
 ---
 
 # Psychodiagnostics — Public Bank v2
