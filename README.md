@@ -1,3 +1,17 @@
+---
+license: cc-by-4.0
+language:
+  - pt
+  - en
+tags:
+  - psychometrics
+  - psychiatric-assessment
+  - embodied-ai
+  - benchmark
+  - agentic-ai
+summary: Public sanitized bank for the Psychodiagnostics-V embodied-agent battery (14 runs: T01-T10 task-v2 + C01-C04 cleanroom).
+---
+
 # Psychodiagnostics — Public Bank v2
 
 Public bank/repository for the Psychodiagnostics-V embodied-agent battery (Kaggle task 409662, v2). This repo contains **data/banks and documentation**, not the private analyses/reports (those remain on the private system/Google Drive).
